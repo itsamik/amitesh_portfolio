@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
 import { HERO_SPECS } from '../data/portfolioData';
+import { ParticleField } from './ParticleField';
 
 interface HeroSectionProps {
   introDone: boolean;
@@ -46,6 +47,9 @@ export function HeroSection({ introDone }: HeroSectionProps) {
       onMouseLeave={handleMouseLeave}
       className="relative z-10 flex min-h-dvh flex-col items-center justify-between overflow-x-clip px-6 pb-10 pt-28 md:px-10 md:pt-32"
     >
+      {/* Organic converging particle formation — subtle backdrop behind name & portrait */}
+      <ParticleField active={introDone} />
+
       {/* Monumental Repeated Horizontal Background Typography */}
       <motion.div
         aria-hidden="true"

@@ -347,6 +347,13 @@ body.intro-locked {
 ::-webkit-scrollbar {
   width: 6px;
 }
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
 ::-webkit-scrollbar-track {
   background: var(--color-canvas);
 }
